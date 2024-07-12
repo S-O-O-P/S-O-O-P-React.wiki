@@ -1,1 +1,0 @@
-https://www.figma.com/design/4t4to6BLdOo4azqSLCDfKH/SOOP?node-id=0-1&t=x4DWUBQXuYDCkTND-0
